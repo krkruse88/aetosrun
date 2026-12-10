@@ -1,6 +1,6 @@
 # Aetos:run privacy policy
 
-**Effective date:** December 6, 2026
+**Effective date:** December 10, 2026
 
 Aetos:run ("the app") is an interval run timer for iPhone, made by Kevin Kruse ("we", "us", "I", "Me"). This policy explains what the app does with your information.
 
